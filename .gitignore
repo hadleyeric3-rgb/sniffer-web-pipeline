@@ -7,3 +7,5 @@ zig-out/
 *.log
 *.pem
 *.key
+.env*
+.envrc
